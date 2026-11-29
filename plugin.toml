@@ -3,7 +3,7 @@ schema_version = 1
 [plugin]
 id          = "navidrome"
 name        = "Navidrome"
-version     = "1.0.0"
+version     = "0.18.0"
 description = "Plays your music library in a browser, on a phone, and in any Subsonic client"
 without_it  = "Music arrives and only the thing that fetched it ever looks at it"
 upstream    = "https://github.com/navidrome/navidrome"
